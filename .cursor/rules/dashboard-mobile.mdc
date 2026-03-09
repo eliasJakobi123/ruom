@@ -1,0 +1,24 @@
+---
+description: Dashboard und alle Seiten immer mobile-optimiert
+globs: src/components/DashboardLayout.jsx src/components/Sidebar.jsx src/components/RuomCard.jsx src/pages/Dashboard*.jsx
+alwaysApply: false
+---
+
+# Dashboard Mobile-First
+
+Das Ruom-Dashboard und **alle** Dashboard-Seiten müssen **immer** mobile-optimiert sein.
+
+## Anforderungen
+
+- **Responsive Breakpoint**: 768px (mobile < 768px, desktop ≥ 768px)
+- **Sidebar**: Auf Mobile als Overlay/Drawer mit Hamburger-Button, auf Desktop fixiert
+- **Layout**: Keine festen minWidth-Werte, die auf Mobile overflow verursachen
+- **Buttons/Actions**: Auf Mobile stapeln oder kleiner, nie abgeschnitten
+- **Card-Grids**: Auf Mobile 1 Spalte, auf Tablet 2 Spalten
+- **Card-Rows**: Auf Mobile horizontales Scrollen mit `-webkit-overflow-scrolling: touch`
+- **Form-Rows** (Profile): Auf Mobile Label über Input stapeln
+- **Padding**: Auf Mobile reduzieren (z.B. 16px statt 24px)
+
+## Neue Dashboard-Seiten
+
+Bei jeder neuen Dashboard-Seite oder -Komponente: Responsive Layout von Anfang an einplanen und testen.

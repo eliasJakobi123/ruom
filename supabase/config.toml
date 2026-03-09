@@ -1,0 +1,18 @@
+# Supabase project config
+# See: https://supabase.com/docs/guides/cli/config
+
+# verify-social-post: Skip gateway JWT check; we validate auth manually with getUser()
+[functions.verify-social-post]
+verify_jwt = false
+
+# get-r2-upload-url: Presigned URLs für R2-Uploads
+[functions.get-r2-upload-url]
+verify_jwt = false
+
+# upload-bunny-video: Video-Upload zu Bunny Stream
+[functions.upload-bunny-video]
+verify_jwt = false
+
+# get-link-preview: og:image/title for link cards (no auth)
+[functions.get-link-preview]
+verify_jwt = false
